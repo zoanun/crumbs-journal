@@ -22,7 +22,7 @@ body.theme-light,body.theme-dark{
  --text-on-accent:#fff;--text-highlight-bg:var(--mark);--text-selection:color-mix(in srgb,var(--text-accent) 24%,transparent);
  --font-text-theme:"Microsoft YaHei","PingFang SC",sans-serif;--font-interface-theme:"Microsoft YaHei","PingFang SC",sans-serif;--font-monospace-theme:"Cascadia Code","JetBrains Mono",Consolas,monospace;
  --titlebar-background:var(--pg);--titlebar-background-focused:var(--pg);--ribbon-background:var(--pg);--ribbon-background-collapsed:var(--pg);
- --tab-container-background:var(--pg);--tab-background-active:var(--card);--tab-outline-color:var(--line);--tab-text-color-active:var(--ink);--tab-text-color-focused-active-current:var(--text-accent);
+ --tab-container-background:var(--pg);--tab-background-active:var(--pg);--file-header-background:var(--pg);--file-header-background-focused:var(--pg);--tab-outline-color:var(--line);--tab-text-color-active:var(--ink);--tab-text-color-focused-active-current:var(--text-accent);
  --divider-color:var(--line);--divider-color-hover:var(--text-accent);
  --nav-item-color:var(--ink);--nav-item-background-active:color-mix(in srgb,var(--text-accent) 15%,transparent);--nav-item-color-active:var(--text-accent);--nav-item-weight-active:600;--nav-item-radius:var(--rr);--nav-indentation-guide-color:var(--line);
  --icon-color:var(--sub);--icon-color-hover:var(--ink);--icon-color-active:var(--text-accent);
@@ -120,7 +120,9 @@ body[data-ll-skin=magazine] .callout.callout{border-width:1px 0;border-color:var
 
 /* ---------- 界面 ---------- */
 .workspace-tab-header.is-active{font-weight:600}
-.view-header{background:var(--pg);border-bottom:1px solid var(--line)}
+/* 标签页、标题栏和下面的页面同一个底色 */
+.workspace-split.mod-root .workspace-leaf-content,.is-phone .workspace-leaf-content{background-color:var(--pg)}
+.view-header{border-bottom:1px solid var(--line)}
 .workspace-split.mod-root{background:var(--pg)}
 .nav-folder-title{font-weight:600}
 .nav-folder.mod-root>.nav-folder-children>.nav-folder>.nav-folder-title{font-family:var(--head);font-size:1.1em}

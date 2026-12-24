@@ -4,6 +4,8 @@
 
 A warm paper-journal theme for Obsidian. Notes sit on a sheet of paper held by a strip of washi tape, second-level headings are marked with a highlighter, and images look like photos stuck to the page. Light and dark modes, desktop and phone.
 
+> The screenshots were taken on Windows, where the handwritten-style headings use the built-in KaiTi font. Phones usually don't have it, so headings will look different there. Installing [LXGW WenKai](https://github.com/lxgw/LxgwWenKai) gets you closer.
+
 ![Journal style](screenshots/journal.png)
 
 | Dark | Magazine | Board |
@@ -28,7 +30,7 @@ To install it by hand, download `theme.css` and `manifest.json` from the [latest
 
 ## Fonts
 
-The theme doesn't download anything. It uses fonts already on your device: LXGW WenKai or KaiTi for headings in the journal style, and Noto Serif SC or Songti in the magazine style. If you have none of them, your system's default serif font is used. For the look in the screenshots on a phone, install [LXGW WenKai](https://github.com/lxgw/LxgwWenKai).
+The theme doesn't download anything. It uses fonts already on your device: LXGW WenKai or KaiTi for headings in the journal style, and Noto Serif SC or Songti in the magazine style. If you have none of them, your system's default serif font is used.
 
 ## License
 
